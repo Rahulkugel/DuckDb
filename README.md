@@ -1,5 +1,12 @@
 # DuckDB Command Reference — Postgres Migration Workflow
 
+INSTALL mysql;
+LOAD mysql;
+
+ATTACH 'host=localhost user=root password=root database=fineract_sarvp port=3306' AS mysql_db (TYPE mysql);
+
+DETACH mysql_db;
+
 Tailored to: `fineract_acme` legacy extraction → DuckDB → CSV/Excel handoff.
 
 ---
