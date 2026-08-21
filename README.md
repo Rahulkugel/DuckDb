@@ -7,6 +7,10 @@ ATTACH 'host=localhost user=root password=root database=fineract_sarvp port=3306
 
 DETACH mysql_db;
 
+CREATE TABLE m_client AS SELECT * FROM mysql_db.m_client;
+CREATE TABLE m_loan AS SELECT * FROM mysql_db.m_loan;
+CREATE TABLE m_loan_transaction AS SELECT * FROM mysql_db.m_loan_transaction;
+
 Tailored to: `fineract_acme` legacy extraction → DuckDB → CSV/Excel handoff.
 
 ---
